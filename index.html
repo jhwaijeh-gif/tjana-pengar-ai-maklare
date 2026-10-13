@@ -164,6 +164,11 @@
     .beforeafter{grid-template-columns:1fr;}
     .exarrow svg{transform:none;}
   }
+  /* Telefon: numret ovanför rubriken så att text och bilder får hela bredden (Judes besked 2026-10-13) */
+  @media(max-width:640px){
+    .step{grid-template-columns:minmax(0,1fr);gap:12px;padding:26px 0;}
+    .step-n{width:30px;height:30px;font-size:13px;}
+  }
 </style>
 <style>
   :root{ --brand:#1A6BFF; --brand-dk:#1457E0; }
